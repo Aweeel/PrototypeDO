@@ -5,3 +5,5 @@ assets/PDF/backups/
 assets/images/profile_pictures/
 assets/json/
 assets/backups/
+config.bat
+node_modules
